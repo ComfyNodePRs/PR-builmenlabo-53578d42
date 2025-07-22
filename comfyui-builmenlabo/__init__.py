@@ -9,8 +9,16 @@ A comprehensive collection of ComfyUI custom nodes including:
 
 Author: BuimenLabo
 Blog: https://note.com/hirodream44
-Version: 1.0.0
 """
+
+# Import version information
+try:
+    from ._version import __version__, PACKAGE_NAME, AUTHOR, BLOG_URL, print_version_info
+    print(f"🚀 {PACKAGE_NAME} v{__version__} - {AUTHOR}")
+    print(f"📝 Blog: {BLOG_URL}")
+except ImportError:
+    __version__ = "1.0.0"
+    print(f"🚀 ComfyUI BuimenLabo v{__version__}")
 
 import os
 import sys
