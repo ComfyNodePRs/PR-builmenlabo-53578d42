@@ -1,0 +1,134 @@
+{
+    "custom_nodes": [
+        {
+            "author": "BuimenLabo",
+            "title": "ComfyUI BuimenLabo - Ultimate Custom Nodes Collection",
+            "id": "comfyui-builmenlabo",
+            "reference": "https://note.com/hirodream44",
+            "files": [
+                "https://github.com/yourusername/comfyui-builmenlabo"
+            ],
+            "install_type": "git-clone",
+            "description": "🚀 Ultimate collection: 🌍 20-language locale toggle, 🔍 AI pose analysis with Gemini, 🦙 Advanced LLM text generation with llama-cpp, 🎛️ Smart ControlNet loader. All-in-one package for international AI workflows.",
+            "category": "Ultimate Collection",
+            "tags": [
+                "multi-language",
+                "locale",
+                "pose-analysis",
+                "gemini",
+                "llm",
+                "llama-cpp",
+                "text-generation",
+                "controlnet",
+                "ai",
+                "translation",
+                "japanese",
+                "international",
+                "workflow",
+                "ultimate"
+            ],
+            "nodename_pattern": [
+                "GeminiPoseAnalyzer",
+                "LlamaCppLoader",
+                "LlamaCppGenerate", 
+                "LlamaCppUnload",
+                "LlamaCppMemoryInfo",
+                "LlamaCppAIO",
+                "MultiControlNetLoader"
+            ],
+            "pip": [
+                "requests>=2.31.0",
+                "numpy>=1.24.0", 
+                "Pillow>=10.0.0",
+                "google-generativeai>=0.3.0",
+                "llama-cpp-python>=0.2.0",
+                "psutil>=5.9.0"
+            ],
+            "preempts": [
+                "locale_toggl",
+                "GeminiPoseAnalyzer", 
+                "LlamaCppText",
+                "comfyui-multi-controlnet-loader"
+            ],
+            "js_path": "js",
+            "web_directory": "web",
+            "version": "1.0.0",
+            "python": ">=3.8",
+            "os": ["windows", "linux", "macos"],
+            "gpu": {
+                "cuda": true,
+                "metal": true,
+                "rocm": true,
+                "cpu": true
+            },
+            "features": {
+                "multi_language": {
+                    "description": "20-language locale toggle with floating UI",
+                    "languages": ["en", "ja", "zh", "ko", "es", "fr", "de", "ru", "it", "pt", "nl", "sv", "no", "da", "fi", "pl", "cs", "hu", "tr", "th"]
+                },
+                "pose_analysis": {
+                    "description": "AI-powered pose analysis using Google Gemini API",
+                    "api_required": "Gemini API key",
+                    "output_languages": 22
+                },
+                "llm_generation": {
+                    "description": "Local LLM text generation with advanced VRAM management",
+                    "models": "GGUF format",
+                    "interactive_ui": true,
+                    "gpu_acceleration": true
+                },
+                "controlnet_smart_loading": {
+                    "description": "Automatic SD/SDXL ControlNet model selection",
+                    "auto_detection": true
+                }
+            },
+            "requirements_notes": {
+                "llama_cpp_gpu": {
+                    "cuda": "CMAKE_ARGS=\"-DGGML_CUDA=on\" pip install llama-cpp-python --force-reinstall --no-cache-dir",
+                    "metal": "CMAKE_ARGS=\"-DGGML_METAL=on\" pip install llama-cpp-python --force-reinstall --no-cache-dir",
+                    "rocm": "CMAKE_ARGS=\"-DGGML_ROCM=on\" pip install llama-cpp-python --force-reinstall --no-cache-dir"
+                },
+                "api_keys": {
+                    "gemini": "Required for pose analysis - Get from https://makersuite.google.com/app/apikey"
+                },
+                "models": {
+                    "llm": "Place GGUF models in ComfyUI/models/llm/",
+                    "controlnet": "Use standard ComfyUI ControlNet directory"
+                }
+            },
+            "installation": {
+                "windows": "Run install.bat after cloning",
+                "manual": "pip install -r requirements.txt",
+                "notes": "See README.md for detailed setup instructions"
+            },
+            "documentation": {
+                "readme": "README.md",
+                "readme_jp": "README_JP.md",
+                "blog": "https://note.com/hirodream44",
+                "examples": "See README for usage examples"
+            },
+            "compatibility": {
+                "comfyui_min_version": "0.1.0",
+                "conflicts": [],
+                "replaces": ["locale_toggl", "GeminiPoseAnalyzer", "LlamaCppText", "comfyui-multi-controlnet-loader"],
+                "tested_with": ["stable-diffusion", "sdxl", "controlnet", "openpose"]
+            },
+            "support": {
+                "blog": "https://note.com/hirodream44",
+                "issues": "GitHub Issues page",
+                "community": "ComfyUI Discord"
+            }
+        }
+    ],
+    "extension_info": {
+        "name": "ComfyUI BuimenLabo",
+        "description": "Ultimate custom nodes collection with international support",
+        "version": "1.0.0",
+        "author": "BuimenLabo",
+        "blog": "https://note.com/hirodream44",
+        "created": "2024-01-01",
+        "updated": "2024-01-01",
+        "license": "MIT",
+        "repository": "https://github.com/yourusername/comfyui-builmenlabo"
+    }
+}
