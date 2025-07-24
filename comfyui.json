@@ -1,0 +1,44 @@
+{
+    "author": "BuimenLabo",
+    "title": "ComfyUI BuimenLabo - Ultimate Custom Nodes Collection",
+    "id": "comfyui-builmenlabo",
+    "reference": "https://note.com/hirodream44",
+    "files": [
+        "https://github.com/comnote-max/builmenlabo"
+    ],
+    "install_type": "git-clone",
+    "description": "🚀 Ultimate collection: 🌍 20-language locale toggle, 🔍 AI pose analysis with Gemini, 🦙 Advanced LLM text generation with llama-cpp, 🎛️ Smart ControlNet loader. All-in-one package for international AI workflows.",
+    "nodename_pattern": [
+        "GeminiPoseAnalyzer",
+        "LlamaCppLoader",
+        "LlamaCppGenerate", 
+        "LlamaCppUnload",
+        "LlamaCppMemoryInfo",
+        "LlamaCppAIO",
+        "MultiControlNetLoader"
+    ],
+    "pip": [
+        "requests>=2.31.0",
+        "numpy>=1.24.0", 
+        "Pillow>=10.0.0",
+        "google-generativeai>=0.3.0",
+        "llama-cpp-python>=0.2.0",
+        "psutil>=5.9.0"
+    ],
+    "tags": [
+        "multi-language",
+        "locale",
+        "pose-analysis",
+        "gemini",
+        "llm",
+        "llama-cpp",
+        "text-generation",
+        "controlnet",
+        "ai",
+        "translation",
+        "japanese",
+        "international",
+        "workflow",
+        "ultimate"
+    ]
+}
